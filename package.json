@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node dist/index.js",
     "dev": "tsx watch src/index.ts",
-    "build": "tsc"
+    "build": "tsc",
+    "knex": "NODE_OPTIONS='--import tsx' knex"
   },
   "repository": {
     "type": "git",
@@ -24,12 +25,14 @@
     "@types/node": "^25.0.3",
     "nodemon": "^3.1.11",
     "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   },
   "dependencies": {
+    "@types/pg": "^8.16.0",
+    "dotenv": "^17.2.3",
     "express": "^5.2.1",
     "knex": "^3.1.0",
-    "pg": "^8.16.3",
-    "tsx": "^4.21.0"
+    "pg": "^8.16.3"
   }
 }
